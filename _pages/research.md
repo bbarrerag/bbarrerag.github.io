@@ -29,7 +29,7 @@ A large part of my PhD has been devoted to developing techniques to describe sys
 **Related publications**
 
 - **B. Barrera**, D. P. Arovas, A. Chandran, and A. Polkovnikov, [*The Moving Born–Oppenheimer Approximation*](https://doi.org/10.1073/pnas.2507816123), PNAS **123**, e2507816123 (2026).
-- **B. Barrera**, N. Verma, R. Queiroz, A. Polkovnikov, and A. Chandran, *Kinematic Quantum Geometry* (manuscript in preparation).
+- **B. Barrera**, N. Verma, R. Queiroz, A. Polkovnikov, and A. Chandran, [*Kinematic Quantum Geometry*](https://arxiv.org/abs/2611.13089), (2026). https://arxiv.org/abs/2611.13089
 
 
 ### Topology in Circuit QED
